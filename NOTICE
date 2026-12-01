@@ -1,0 +1,7 @@
+zed-razor — Razor language support for Zed
+
+languages/razor/highlights.scm combines:
+  - the C# highlight queries of zed-extensions/csharp (https://github.com/zed-extensions/csharp), Apache License 2.0;
+  - the Razor highlight and injection queries of tris203/tree-sitter-razor (https://github.com/tris203/tree-sitter-razor), MIT License, Copyright (c) tris203.
+languages/razor/brackets.scm is taken from zed-extensions/csharp (Apache License 2.0).
+The grammar itself is tris203/tree-sitter-razor (MIT), fetched by Zed at build time.
